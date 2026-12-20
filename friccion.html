@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fricción — Caro Durán</title>
+<meta name="description" content="Fricción, the new single from Caro Durán. Out Dec 26. Live on New Year's Eve in Brooklyn.">
+<meta property="og:title" content="Fricción — Caro Durán">
+<meta property="og:description" content="New single out Dec 26. Live on New Year's Eve, Brooklyn.">
+<meta property="og:image" content="https://caroduran.co/friccion.jpg">
+<meta property="og:url" content="https://caroduran.co/friccion">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#000000">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;500;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<script>
+const RELEASE = new Date("2026-12-26T10:00:00-05:00"); // 26 dic, 10 am NY
+const LINKS = {
+  presave:  "https://laylo.com/caroduran/frrnMB",
+  tickets:  "https://link.dice.fm/S8c3e98b46fa",
+  spotify:  "https://open.spotify.com/album/1hy5iIDgPC8L6WJgrJEdGx",
+  apple:    "",
+  youtube:  "",
+  tidal:    "",
+  amazon:   "",
+  deezer:   "",
+  beatport: "",
+  all:      "https://distrokid.com/hyperfollow/carodurn/friccin"
+};
+</script>
+<style>
+  :root{--fg:#f4f4f2;--dim:rgba(244,244,242,.62);--line:rgba(244,244,242,.18);--red:#e0281f}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{background:#000;color:var(--fg);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  body{min-height:100svh;display:flex;justify-content:center}
+  .bg{position:fixed;inset:0;background:url(friccion-vertical.jpg) center/cover no-repeat;filter:grayscale(0) contrast(1.05);opacity:.38;transform:scale(1.04)}
+  .bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,.25) 35%,rgba(0,0,0,.85) 70%,#000 100%)}
+  .grain{position:fixed;inset:-50%;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence baseFrequency='.9' numOctaves='2'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");animation:g 1.2s steps(4) infinite}
+  @keyframes g{0%{transform:translate(0,0)}25%{transform:translate(-3%,2%)}50%{transform:translate(2%,-3%)}75%{transform:translate(-2%,-1%)}}
+  main{position:relative;width:100%;max-width:460px;padding:56px 24px 48px;display:flex;flex-direction:column;align-items:center;text-align:center}
+  .logo{width:22px;height:40px;margin-bottom:40px}
+  .cover{width:100%;aspect-ratio:1;border-radius:4px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+  .cover img{width:100%;height:100%;object-fit:cover;display:block}
+  h1{font-family:Unbounded,sans-serif;font-weight:700;font-size:clamp(40px,12vw,58px);letter-spacing:.01em;margin-top:34px;line-height:1}
+  .artist{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--dim);margin-top:14px}
+  .status{font-size:13px;letter-spacing:.28em;text-transform:uppercase;margin-top:28px}
+  .count{font-family:Unbounded,sans-serif;font-weight:300;font-size:22px;letter-spacing:.06em;margin-top:10px;font-variant-numeric:tabular-nums}
+  .btns{width:100%;display:flex;flex-direction:column;gap:10px;margin-top:30px}
+  a.btn{display:flex;align-items:center;justify-content:space-between;width:100%;padding:17px 20px;border:1px solid var(--line);border-radius:2px;color:var(--fg);text-decoration:none;font-size:14px;letter-spacing:.18em;text-transform:uppercase;background:rgba(0,0,0,.35);backdrop-filter:blur(6px);transition:background .2s,border-color .2s}
+  a.btn:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.45)}
+  a.btn.primary{background:var(--fg);color:#000;border-color:var(--fg);font-weight:500}
+  a.btn.primary:hover{background:#fff}
+  a.btn .arr{font-family:Inter;letter-spacing:0;opacity:.7}
+  .sep{width:100%;height:1px;background:var(--line);margin:34px 0 0}
+  .show{margin-top:30px}
+  .show h2{font-family:Unbounded,sans-serif;font-weight:500;font-size:24px;letter-spacing:.04em}
+  .show p{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--dim);margin-top:10px;line-height:1.9}
+  a.btn.tickets{margin-top:22px;border-color:var(--red);color:var(--fg)}
+  a.btn.tickets:hover{background:var(--red)}
+  .story{font-size:15px;line-height:1.75;color:var(--dim);margin-top:36px;font-weight:300;max-width:380px}
+  .social{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 20px;margin-top:30px}
+  .social a{color:var(--fg);text-decoration:none;font-size:11px;letter-spacing:.22em;text-transform:uppercase;opacity:.8;border-bottom:1px solid transparent;padding-bottom:3px}
+  .social a:hover{opacity:1;border-color:var(--fg)}
+  footer{margin-top:44px;font-size:11px;letter-spacing:.28em;color:rgba(244,244,242,.4);text-transform:uppercase}
+  footer a{color:inherit;text-decoration:none}
+  section{width:100%}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="bg"></div><div class="grain"></div>
+<main>
+  <a href="/" aria-label="Caro Durán home" style="display:block;margin-bottom:40px"><svg class="logo" style="margin:0" viewBox="0 0 22 40" aria-label="Caro Durán"><rect x="0" y="9" width="8.5" height="22" fill="#f4f4f2"/><rect x="13" y="0" width="8.5" height="40" fill="#f4f4f2"/></svg></a>
+
+  <div class="cover"><img src="friccion.jpg" alt="Hands patching cables on a modular synthesizer"></div>
+
+  <h1>FRICCIÓN</h1>
+  <div class="artist">Caro Durán</div>
+
+  <!-- Antes del lanzamiento -->
+  <section id="pre">
+    <div class="status">Out Dec 26</div>
+    <div class="count" id="count">—</div>
+    <div class="btns">
+      <a class="btn primary" id="b-presave" href="#" target="_blank" rel="noopener">Pre-save <span class="arr">→</span></a>
+    </div>
+  </section>
+
+  <!-- Después del lanzamiento -->
+  <section id="post" hidden>
+    <div class="status">Out now</div>
+    <div class="btns" id="platforms"></div>
+  </section>
+
+  <p class="story">We first discovered energy through friction: two stones, struck together until the first spark. At my live shows, when our hands touch, we create sound. I made this song with the sounds we created together at the last two Umbral shows.</p>
+
+  <div class="sep"></div>
+  <section class="show">
+    <h2><a href="umbral" style="color:inherit;text-decoration:none">UMBRAL</a></h2>
+    <p>New Year's Eve · Live Techno<br>Dec 31 · Hana House · Brooklyn</p>
+    <a class="btn tickets" id="b-tickets" href="#" target="_blank" rel="noopener">Tickets <span class="arr">→</span></a>
+  </section>
+
+  <div class="sep"></div>
+  <nav class="social">
+    <a href="https://open.spotify.com/artist/2zjNPJSHqu1oVUerp8RvaB" target="_blank" rel="noopener">Spotify</a>
+    <a href="https://instagram.com/caroduranh" target="_blank" rel="noopener">Instagram</a>
+    <a href="/">caroduran.co</a>
+    <a href="mailto:info@caroduran.co">Contact</a>
+  </nav>
+  <footer>Caro Durán · New York</footer>
+</main>
+<script>
+  const $=id=>document.getElementById(id);
+  $('b-presave').href=LINKS.presave;
+  $('b-tickets').href=LINKS.tickets;
+  const PLATFORMS=[["spotify","Spotify"],["apple","Apple Music"],["youtube","YouTube Music"],["tidal","TIDAL"],["amazon","Amazon Music"],["deezer","Deezer"],["beatport","Beatport"],["all","All platforms"]];
+  const box=$('platforms');
+  PLATFORMS.forEach(([k,label],i)=>{
+    if(!LINKS[k]) return;
+    const a=document.createElement('a');
+    a.className='btn'+(i===0?' primary':''); a.href=LINKS[k]; a.target='_blank'; a.rel='noopener';
+    a.innerHTML=label+' <span class="arr">→</span>'; box.appendChild(a);
+  });
+  function tick(){
+    const ms=RELEASE-new Date();
+    if(ms<=0){ $('pre').hidden=true; $('post').hidden=false; return; }
+    const d=Math.floor(ms/864e5), h=Math.floor(ms/36e5)%24, m=Math.floor(ms/6e4)%60, s=Math.floor(ms/1e3)%60;
+    $('count').textContent=`${d}d ${String(h).padStart(2,'0')}:${String(m).padStart(2,'0')}:${String(s).padStart(2,'0')}`;
+    requestAnimationFrame(()=>setTimeout(tick,250));
+  }
+  tick();
+</script>
+</body>
+</html>
